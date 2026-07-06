@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="register.css">
+</head>
+
+<body>
+
+
+    <header>
+        <section>
+            <img src="images/logo.png" alt="">
+            <h1>𝓡𝓚-𝓕𝓾𝓻𝓷𝓲𝓽𝓾𝓻𝓮𝓼</h1>
+        </section>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="product.html">Product</a>
+            <a href="index.html">Contact</a>
+            <a href="register.html">SignUp</a>
+        </nav>
+        <button><a href="user.html"><img src="images/icon-user.png" alt=""></a></button>
+    </header>
+
+    <main>
+        <section id="RegForm">
+            <h1>Register Form</h1>
+            <form action="" id="myform">
+                <label for="">UserName : <input type="text" id="Uname"></label> <br><br>
+                <label for="">Password : <input type="password" id="pwd"></label><br><br>
+                <button>Register</button>
+            </form>
+            <h1 id="msg"></h1>
+        </section>
+    </main>
+    
+    <footer>
+        <h3>This Website Is Created By Kishore © 2026</h3>
+    </footer>
+</body>
+
+<script>
+    let myform = document.getElementById("myform");
+    let message = document.getElementById("msg");
+
+    myform.onsubmit = (e) => {
+        e.preventDefault();
+        let Username = document.getElementById("Uname").value;
+        let password = document.getElementById("pwd").value;
+
+        if (Username == "" || password == "") {
+            message.innerText = "You Must Fill UserName Or Password"
+            message.style.color = "red"
+        }
+        else {
+
+            let user = {
+                name: Username,
+                pwd: password
+            }
+
+            let setdata = localStorage.setItem("users", JSON.stringify(user));
+            message.innerText = "Register Success"
+            message.style.color = "green"
+
+            setTimeout(() => {
+                window.location.href = "Login.html"
+            }, 1500);
+        }
+
+    }
+
+</script>
+
+</html>

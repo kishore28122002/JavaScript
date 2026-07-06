@@ -1,0 +1,33 @@
+main {
+    text-align: center;
+    margin: auto;
+    font-weight: 700;
+    padding: 30px;
+}
+
+#user {
+    background-color: lightsalmon;
+    width: 300px;
+    padding: 40px;
+    border-radius: 20px;
+    position: relative;
+    margin: auto;
+    margin-top: 10%;
+    box-shadow: 10px 10px 20px gray;
+}
+
+
+
+button,input {
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    padding: 5px;
+    width: 150px;
+
+    &:hover{
+        background-color: lightgoldenrodyellow;
+        color: black;
+        font-weight: 00;
+    }
+}

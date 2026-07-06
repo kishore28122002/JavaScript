@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="" id="form">
+        <table border="1">
+            <tr>
+                <th colspan="2">Register Form</th>
+            </tr>
+            <tr>
+                <td>User-Name</td>
+                <td><input type="text" id="name"></td>
+            </tr>
+
+            <tr>
+                <td>Password</td>
+                <td><input type="password" id="psw"></td>
+            </tr>
+            <tr>
+                <td colspan="2"><button style="width: 100%;">submit</button></td>
+            </tr>
+        </table>
+    </form>
+    <h1 id="msg"></h1>
+</body>
+
+<script>
+    let form = document.getElementById("form")
+    form.onsubmit = function submitform(e) {
+        e.preventDefault()
+        let Name = document.getElementById("name").value
+        let Psw = document.getElementById("psw").value
+        let Msg = document.getElementById("msg")
+
+        if (Name == "" || Psw == "") {
+            Msg.innerText = "UserName or Password Not Valid"
+            Msg.style.color = "red"
+        }
+        else {
+            Msg.innerText = "Login Success"
+            Msg.style.color = "green"
+        }
+    }
+</script>
+
+</html>

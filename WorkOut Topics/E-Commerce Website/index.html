@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <header>
+        <section>
+            <img src="images/logo.png" alt="">
+            <h1>𝓡𝓚-𝓕𝓾𝓻𝓷𝓲𝓽𝓾𝓻𝓮𝓼</h1>
+        </section>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="product.html">Product</a>
+            <a href="#contact">Contact</a>
+            <a href="register.html">SignUp</a>
+        </nav>
+        <button><a href="user.html"><img src="images/icon-user.png" alt=""></a></button>
+    </header>
+
+    <main>
+        <section id="home">
+            <img src="images/backgroung1.avif" alt="" width="100%" height="530px" id="caro">
+        </section>
+
+        <section id="contact">
+            <h1>Contact</h1>
+            <table>
+                <tr>
+                    <td><img src="images/icon-phone.png" alt="" height="50px" width="50px"></td>
+                    <td>----------</td>
+                    <td>
+                        <h3>Mobile Number : 9940913974</h3>
+                    </td>
+                </tr>
+                <tr>
+                    <td><img src="images/icon-email.png" alt="" height="50px" width="50px"></td>
+                    <td>----------</td>
+                    <td>
+                        <h3> Email : Kishore2002@gmail.com</h3>
+                    </td>
+                </tr>
+                <tr>
+                    <td> <img src="images/icon-whatsapp.png" alt="" height="50px" width="50px"></td>
+                    <td>----------</td>
+                    <td>
+                        <h3> Whatsapp Number : 9940913974 </h3>
+                    </td>
+                </tr>
+                <tr>
+                    <td><img src="images/icon-location.png" alt="" height="50px" width="50px"></td>
+                    <td>----------</td>
+                    <td>
+                        <h3> Address: Sangillyandapuram,Tiruchirappalli, MainRoad, Melapudur, Trichy-620007</h3>
+                    </td>
+                </tr>
+            </table>
+
+        </section>
+
+    </main>
+    <footer>
+        <h3>This Website Is Created By Kishore © 2026</h3>
+    </footer>
+</body>
+<script>
+    let i = 0;
+    images = ["images/backgroung5.jpg", "images/backgroung4.jpg", "images/backgroung3.jpg", "images/backgroung2.jpg", "images/backgroung1.avif"]
+    setInterval(() => {
+        document.getElementById("caro").setAttribute("src", images[i]);
+        i++
+        if(i==images.length){
+            i=0
+        }
+    },2000)
+</script>
+
+</html>

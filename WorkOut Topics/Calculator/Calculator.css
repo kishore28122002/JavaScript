@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    position: relative;
+    top: 30px;
+    text-decoration: underline;
+}
+
+.container {
+    margin-top: 50px;
+    background-color: yellow;
+    padding: 20px 10px;
+    height: fit-content;
+    width: fit-content;
+    border-radius: 20px;
+}
+
+.ipbtn {
+    width: 420px;
+    background-color: lightgreen;
+    display: flex;
+    border-radius: 20PX;
+}
+
+#input {
+    width: 350px;
+    height: 60px;
+    background-color: lightgreen;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    font-size: 30px;
+    padding-left: 30px;
+}
+
+#on {
+    height: 60px;
+    width: 100px;
+    border-radius: 20px;
+    position: relative;
+    border: 2px solid gray;
+    outline: none;
+    background-color: lightgreen;
+    font-weight: 900;
+    font-size: 16px;
+
+    &:hover {
+        font-size: 20px;
+        background-color: gray;
+    }
+
+}
+
+.btns {
+    margin-top: 10px;
+    height: 380px;
+    width: 380px;
+    background-color: lightgreen;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+.btns input[type="button"] {
+    height: 60px;
+    width: 60px;
+    border-radius: 20px;
+    text-align: center;
+    margin: 7px;
+    font-weight: 900;
+    font-size: 16px;
+    outline: none;
+
+    &:hover {
+        font-size: 20px;
+        background-color: lightslategray;
+    }
+}

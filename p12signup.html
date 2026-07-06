@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    <main>
+        <section id="login">
+            <h1>Login Form</h1>
+            <form action="" id="myform">
+                <label for="">UserName : <input type="text" id="Uname"></label> <br><br>
+                <label for="">Password : <input type="password" id="pwd"></label><br><br>
+                <button>LogIn</button>
+            </form>
+            <h1 id="msg"></h1>
+        </section>
+    </main>
+
+</body>
+<script>
+
+    let myform = document.getElementById("myform");
+
+    let message = document.getElementById("msg");
+
+
+    myform.onsubmit = (e) => {
+        e.preventDefault();
+        let username = document.getElementById("Uname").value;
+        let password = document.getElementById("pwd").value;
+
+        let getdata = JSON.parse(localStorage.getItem("users"))
+
+        if ((username == getdata.name) && (password == getdata.pwd)) {
+
+            message.innerText = "LogIn Successfully"
+            message.style.color = "green"
+            
+        }
+        else {
+            message.innerText = "Invalid UserName Or Password"
+            message.style.color = "red"
+        }
+    }
+
+
+</script>
+
+
+</html>

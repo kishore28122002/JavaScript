@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom-ClassList</title>
+    <style>
+        .add {
+            height: 100px;
+            width: 100px;
+            background-color: greenyellow;
+        }
+
+        .remove {
+            height: 100px;
+            width: 100px;
+            background-color: greenyellow;
+        }
+
+        .toggle {
+            height: 100px;
+            width: 100px;
+            background-color: greenyellow;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Add ClassList</h1>
+    <div id="add"></div>
+    <br>
+    <h1>Remove ClassList</h1>
+    <div id="remove" class="remove"></div>
+    <br>
+    <h1>Toggle ClassList</h1>
+    <div class="toggle" id="toggle"></div>
+    <br>
+    <button id="btn">Toggle</button>
+
+</body>
+<script>
+    let add = document.getElementById("add").classList.add("add")
+    let remove = document.getElementById("remove").classList.remove("remove")
+    let btn = document.getElementById("btn")
+    btn.onclick = function () {
+        let toggle = document.getElementById("toggle").classList.toggle("toggle")
+    }
+</script>
+
+</html>

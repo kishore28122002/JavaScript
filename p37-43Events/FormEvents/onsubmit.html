@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Register Form</h1>
+    <form action="" id="myform">
+        <label for="">Username
+            <input type="text" id="user" placeholder="Enter Username">
+        </label><br><br>
+        <label for="">password
+            <input type="password" id="pass" placeholder="Enter password">
+        </label><br><br>
+        <button>Submit</button>
+    </form>
+    <h2 id="msg"></h2>
+</body>
+<script>
+    let myform = document.getElementById("myform");
+
+    myform.onsubmit = function(e){
+        e.preventDefault();
+         let user = document.getElementById("user").value;
+         let pass = document.getElementById("pass").value;
+
+         if(user == "" || pass == ""){
+            document.getElementById("msg").innerText = "Enter Username And Password"
+            document.getElementById("msg").style.backgroundColor = "Red";
+            alert("Enter Username and Password");
+         }
+         else{
+            document.getElementById("msg").innerText = "Login Success";
+            document.getElementById("msg").style.backgroundColor = "green";
+            alert("Login Success");
+         }
+
+    }
+</script>
+</html>

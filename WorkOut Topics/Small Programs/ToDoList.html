@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDoList</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>ToDoList</h1>
+        <div class="box">
+            <input type="text" placeholder="Enter Your Tasks" id="task">
+            <input type="button" value="Add" id="add">
+            <ol id="ol"></ol>
+        </div>
+    </div>
+</body>
+
+<script>
+    let add = document.getElementById("add")
+    let ol = document.getElementById("ol")
+    let task = document.getElementById("task")
+
+    add.onclick = function () {
+
+        if (task.value == "") {
+            alert("You Must Enter Any tasks...!")
+        }
+        else {
+            let li = document.createElement("li")
+            li.textContent = task.value;
+            li.style.margin = "15px"
+            ol.appendChild(li);
+            let del = document.createElement("button")
+            del.innerText = "X"
+            del.style.marginLeft = "10px"
+            del.onclick = function () {
+                li.style.textDecoration ="line-through"
+            }
+            li.appendChild(del)
+            task.value = ""
+        }
+
+    }
+</script>
+
+</html>

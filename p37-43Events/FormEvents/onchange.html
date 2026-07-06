@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <select name="" id="city">
+        <option value="">Choose City</option>
+        <option value="trichy">trichy</option>
+        <option value="salam">salam</option>
+        <option value="karur">karur</option>
+        <option value="madurai">madurai</option>
+    </select>
+    <p id="msg"></p>
+</body>
+
+<script>
+    let city = document.getElementById("city")
+    let msg =document.getElementById("msg")
+
+    city.addEventListener("change", () => {
+        msg.innerText=city.value
+    })
+
+</script>
+
+</html>  

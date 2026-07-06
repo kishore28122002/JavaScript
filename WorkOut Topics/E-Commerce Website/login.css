@@ -1,0 +1,37 @@
+main {
+    text-align: center;
+    margin: auto;
+    font-weight: 700;
+    padding: 30px;
+}
+
+#login {
+    background-color: lightsalmon;
+    width: 500px;
+    padding: 40px;
+    border-radius: 20px;
+    position: relative;
+    margin: auto;
+    margin-top: 10%;
+    box-shadow: 10px 10px 20px gray;
+}
+#myform{
+    margin: 20px;
+}
+
+#myform>label>input {
+    border-radius: 20px;
+    padding: 5px;
+    border: none;
+    outline: none;
+}
+
+#myform>button {
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    padding: 5px;
+    width: 150px;
+    font-weight: 700;
+
+}

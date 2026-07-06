@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom-Selector</title>
+</head>
+
+<body>
+
+    <h1 id="idSelector">Heading----Id Selector</h1>
+    <h1 class="classSelector">Heading----Class Selector</h1>
+    <h2>Heading----TagName Selector</h2>
+    <h1 class="querySelector">Heading----Query-Selector</h1>
+    <h1 class="querySelectorAll">Heading----Query-SelectorAll</h1>
+    <h1 class="querySelectorAll">Heading----Query-SelectorAll</h1>
+    <h1 class="querySelectorAll">Heading----Query-SelectorAll</h1>
+
+</body>
+<script>
+    //id Selector
+
+    let idSelector = document.getElementById("idSelector")
+    idSelector.style.backgroundColor = "red"
+
+
+    //Class Selector
+
+    let clsssSelector = document.getElementsByClassName("classSelector")
+    clsssSelector[0].style.backgroundColor = "blue"
+
+
+    //Tag Selector
+
+    let tagSelector = document.getElementsByTagName("h2")
+    tagSelector[0].style.backgroundColor = "green"
+
+    //query Selector
+
+    let querySelector = document.querySelector(".querySelector")
+    querySelector.style.backgroundColor = "yellow"
+
+    //query SelectorAll
+
+    let querySelectorAll = document.querySelectorAll('.querySelectorAll')
+    querySelectorAll.forEach(querySelectorAll => querySelectorAll.style.backgroundColor = "orange")
+
+</script>
+
+</html>

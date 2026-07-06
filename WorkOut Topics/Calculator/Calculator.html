@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="Calculator.css">
+</head>
+
+<body>
+    <center>
+        <h1>Calculator</h1>
+        <div class="container">
+            <div class="ipbtn">
+                <input type="text" id="input">
+                <input type="button" value="ON" onclick="on()" id="on">
+            </div>
+
+            <div class="btns" id="button">
+                <table>
+                    <tr>
+                        <td><input type="button" value="AC" onclick="clr()"></td>
+                        <td><input type="button" value="DEl" onclick="del()"></td>
+                        <td><input type="button" value="OFF" onclick="off()"></td>
+                        <td><input type="button" value="/" onclick="input.value+='/'"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="button" value="7" onclick="input.value+='7'"></td>
+                        <td><input type="button" value="8" onclick="input.value+='8'"></td>
+                        <td><input type="button" value="9" onclick="input.value+='9'"></td>
+                        <td><input type="button" value="*" onclick="input.value+='*'"></td>
+                    </tr>
+
+                    <tr>
+                        <td><input type="button" value="4" onclick="input.value+='4'"></td>
+                        <td><input type="button" value="5" onclick="input.value+='5'"></td>
+                        <td><input type="button" value="6" onclick="input.value+='6'"></td>
+                        <td><input type="button" value="-" onclick="input.value+='-'"></td>
+                    </tr>
+
+                    <tr>
+                        <td><input type="button" value="1" onclick="input.value+='1'"></td>
+                        <td><input type="button" value="2" onclick="input.value+='2'"></td>
+                        <td><input type="button" value="3" onclick="input.value+='3'"></td>
+                        <td><input type="button" value="+" onclick="input.value+='+'"></td>
+                    </tr>
+
+                    <tr>
+                        <td><input type="button" value="%" onclick="input.value+='%'"></td>
+                        <td><input type="button" value="0" onclick="input.value+='0'"></td>
+                        <td><input type="button" value="." onclick="input.value+='.'"></td>
+                        <td><input type="button" value="=" onclick="equal()"></td>
+                    </tr>
+
+                </table>
+            </div>
+        </div>
+    </center>
+</body>
+<script>
+    let inputbox = document.getElementById("input")
+
+    function clr() {
+        inputbox.value = ""
+    }
+
+    function del() {
+        let current = inputbox.value
+        inputbox.value = current.slice(0, -1)
+    }
+
+    function equal() {
+        inputbox.value = eval(inputbox.value)
+    }
+
+    let btn = document.getElementById("button")
+    function off() {
+        btn.style.display = "none"
+        inputbox.value = "";
+    }
+
+    function on() {
+        btn.style.display = "block"
+    }
+
+</script>
+
+</html>

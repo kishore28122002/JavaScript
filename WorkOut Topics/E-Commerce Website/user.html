@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="user.css">
+</head>
+
+<body>
+
+    <header>
+        <section>
+            <img src="images/logo.png" alt="">
+            <h1>𝓡𝓚-𝓕𝓾𝓻𝓷𝓲𝓽𝓾𝓻𝓮𝓼</h1>
+        </section>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="product.html">Product</a>
+            <a href="index.html">Contact</a>
+            <a href="register.html">SignUp</a>
+        </nav>
+        <button><a href="user.html"><img src="images/icon-user.png" alt=""></a></button>
+    </header>
+
+
+    <main>
+        <section id="user">
+            <h1>User Details</h1>
+            <span id="name"></span><br><br>
+            <span id="pwd"></span><br><br>
+            <button id="btn">LogOut</button> <br><br>
+            <input type="button" value="Register" onclick="register()"> <br><br>
+            <h2 id="msg"></h2>
+        </section>
+    </main>
+    
+    <footer>
+        <h3>This Website Is Created By Kishore © 2026</h3>
+    </footer>
+</body>
+<script>
+
+    let Uname = document.getElementById("name")
+    let password = document.getElementById("pwd")
+    let button = document.getElementById("btn");
+    let message = document.getElementById("msg");
+
+
+    let getdata = JSON.parse(localStorage.getItem("users"))
+
+    Uname.innerText = `UserName : ${getdata.name}`
+    password.innerText = `Password : ${getdata.pwd}`
+
+
+    button.onclick = () => {
+
+        localStorage.removeItem("users")
+        message.innerText = "LogOut SuccessFull"
+        message.style.color = "yellow"
+        setTimeout(() => {
+            window.location.href = "register.html"
+        }, 1500);
+    }
+
+    function register() {
+        // localStorage.removeItem("users")
+        setTimeout(() => {
+            window.location.href = "register.html"
+        }, 500);
+    }
+
+</script>
+
+</html>

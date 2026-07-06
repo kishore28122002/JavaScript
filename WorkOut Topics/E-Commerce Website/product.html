@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="product.css">
+</head>
+
+<body>
+
+    <header>
+        <section>
+            <img src="images/logo.png" alt="">
+            <h1>𝓡𝓚-𝓕𝓾𝓻𝓷𝓲𝓽𝓾𝓻𝓮𝓼</h1>
+        </section>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="product.html">Product</a>
+            <a href="index.html">Contact</a>
+            <a href="register.html">SignUp</a>
+        </nav>
+        <button><a href="user.html"><img src="images/icon-user.png" alt=""></a></button>
+    </header>
+
+    </main>
+    <section>
+        <h1 style="text-align: center;margin-top: 20px;">Product List</h1>
+        <div id="products">
+        </div>
+    </section>
+    <main>
+        
+    <footer>
+        <h3>This Website Is Created By Kishore © 2026</h3>
+    </footer>
+
+</body>
+<script>
+
+    let product = document.getElementById("products");
+
+    fetch("http://localhost:5000/product")
+        .then(response => response.json())
+        .then(data => displayProduct(data))
+        .catch(err => console.log(err.message))
+
+    function displayProduct(data) {
+        data.forEach(ele => {
+            let card = document.createElement("div")
+            card.classList.add("card")
+
+            card.innerHTML = `
+                 
+                 <img src="${ele.image}" alt="${ele.name}">
+                 <h2>Name :${ele.name}</h2>
+                 <h2>Rating :${ele.rating.stars}</h2>
+                 <h2> Count :${ele.rating.count}</h2>
+                 <div>
+                    <button>Buy</button>
+                    <button>Add Cart</button>
+                </div>
+            `
+            product.appendChild(card)
+        });
+    }
+
+</script>
+
+</html>

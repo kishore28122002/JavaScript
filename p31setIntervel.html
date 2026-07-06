@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SetIntervel</title>
+</head>
+
+<body>
+    <h1>SetIntervel</h1>
+    <div id="msg"></div>
+</body>
+
+<script>
+
+    let message = document.getElementById("msg")
+
+    let i = 0
+
+    let frindsName = ["Kishore", "Srinath", "Kalai", "kumaran", "Ajith", "Siva"]
+
+    setInterval(() => {
+        message.innerText = frindsName[i]
+        i++
+        if (i == frindsName.length) {
+            i = 0
+        }
+    }, 2000)
+
+</script>
+
+</html>

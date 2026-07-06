@@ -1,0 +1,40 @@
+
+  div {
+      display: flex;
+      flex-wrap: wrap;
+  }
+
+  .card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-around;
+      height: 470px;
+      width: 240px;
+      margin: 20px;
+      padding: 20px;
+      border: 2px solid gray;
+      border-radius: 20px;
+      flex-grow: 1;
+
+
+      &:hover {
+          transform: scale(1.03);
+          transition: 1.0s linear;
+          box-shadow: 2px 2px 20px gray;
+        
+      }
+  }
+
+  .card>img {
+      height: 200px;
+      width: 200px;
+      border-radius: 20px;
+  }
+
+  .card>div>button {
+      margin: 10px;
+      border-radius: 20px;
+      width: 70px;
+      height: 30px;
+  }
